@@ -1,0 +1,79 @@
+uploads = []
+
+[[generated]]
+id = "3VT_97zMC0RVRUsEtnf8k"
+uri = "file://artifacts/ar-razzaq/src/assets/images/pet.jpg.png"
+type = "image"
+title = "pet blow molding machine"
+
+[[outputs]]
+id = "ljeqrL2W7ffkXabxahIm0"
+uri = "file://attached_assets/stock_images/water_treatment_plant_1.jpg"
+type = "image"
+title = "water treatment plant"
+
+[[outputs]]
+id = "G4Z1ju6NUADwMEDD6JP2G"
+uri = "file://attached_assets/stock_images/water_treatment_plant_2.jpg"
+type = "image"
+title = "water treatment plant"
+
+[[outputs]]
+id = "tc8v7j5__zg2-2Tx8Xbyi"
+uri = "file://attached_assets/stock_images/water_treatment_plant_3.jpg"
+type = "image"
+title = "water treatment plant"
+
+[[outputs]]
+id = "-Lii4IIv-jpRrLcF7RGEW"
+uri = "file://attached_assets/stock_images/water_treatment_plant_4.jpg"
+type = "image"
+title = "water treatment plant"
+
+[[outputs]]
+id = "EegP3AZSz5de2kjcwUchr"
+uri = "file://attached_assets/stock_images/pet_blow_molding_machine_1.jpg"
+type = "image"
+title = "PET plastic bottle stretch blow molding machine in a factory production line"
+
+[[outputs]]
+id = "88AYcDm95IvVsXX2FUy2C"
+uri = "file://attached_assets/stock_images/pet_blow_molding_machine_2.jpg"
+type = "image"
+title = "PET plastic bottle stretch blow molding machine in a factory production line"
+
+[[outputs]]
+id = "clU5kK2C2kqZ-mNP-pei5"
+uri = "file://attached_assets/stock_images/pet_blow_molding_machine_3.jpg"
+type = "image"
+title = "PET plastic bottle stretch blow molding machine in a factory production line"
+
+[[outputs]]
+id = "Gl0npMz2Zy3PVhu0zASXe"
+uri = "file://attached_assets/stock_images/pet_blow_molding_machine_4.jpg"
+type = "image"
+title = "PET plastic bottle stretch blow molding machine in a factory production line"
+
+[[outputs]]
+id = "iQ5yv9DJaWDnzFWfsPOKn"
+uri = "file://attached_assets/stock_images/pet_blow_molding_machine_5.jpg"
+type = "image"
+title = "PET plastic bottle stretch blow molding machine in a factory production line"
+
+[[outputs]]
+id = "ENWJxqQGrscsTOw76Ppb3"
+uri = "file://attached_assets/image_search/pet_option_1.jpg"
+type = "image"
+title = "Automatic PET Stretch Blow Molding Machine"
+
+[[outputs]]
+id = "ZZiP8Gh4EIhxRV4Hk05qv"
+uri = "file://attached_assets/image_search/pet_option_3.jpg"
+type = "image"
+title = "Industrial bottle blow molding machine in factory."
+
+[[outputs]]
+id = "ll-kxheRe3af5qoIUjXqx"
+uri = "file://attached_assets/image_search/pet_option_4.jpg"
+type = "image"
+title = "Blue FlexBlow bottle blowing machine in factory."

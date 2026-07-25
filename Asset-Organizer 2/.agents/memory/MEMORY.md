@@ -1,0 +1,4 @@
+- [SVG animateMotion begin offsets](svg-animatemotion-begin.md) — stagger looping motion dots with NEGATIVE begin; positive begin parks them at SVG origin (0,0) until start.
+- [ar-razzaq image weight](ar-razzaq-images.md) — compress new ar-razzaq photos (magick 1600px q82) before commit; raw assets bloat the Vite bundle.
+- [API healthcheck root probe](api-healthcheck-root-probe.md) — deploy healthcheck probes the service ROOT path (/api), not just /api/healthz; root must return 200 or deploys flap/serve stale.
+- [ar-razzaq navbar breakpoint](ar-razzaq-nav-breakpoint.md) — desktop nav switches to hamburger below `lg` (1024), NOT `xl`; Windows scaling makes HP laptops report <1280 and fall into phone mode.

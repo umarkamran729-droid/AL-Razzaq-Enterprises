@@ -1,0 +1,170 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "mt_JPOb6Z5-xTPguBJGAb"
+uri = "file://artifacts/ar-razzaq/public/images/hero.jpg"
+type = "image"
+title = "industrial factory manufacturing floor bottling line"
+
+[[outputs]]
+id = "IdESAuUByhwxsdaKdsx4E"
+uri = "file://artifacts/ar-razzaq/public/images/about-hero.jpg"
+type = "image"
+title = "industrial workers factory floor wide shot with heavy machinery"
+
+[[outputs]]
+id = "Yl_5rm9QMitGQhap9nBik"
+uri = "file://artifacts/ar-razzaq/public/images/export.jpg"
+type = "image"
+title = "shipping containers port logistics export shipment"
+
+[[outputs]]
+id = "i90nqJCoSmMAt3oJoXtUG"
+uri = "file://artifacts/ar-razzaq/public/images/prod-beverage.jpg"
+type = "image"
+title = "beverage factory production line machinery"
+
+[[outputs]]
+id = "nSI0-k9kB1OdS_jGfUHz0"
+uri = "file://artifacts/ar-razzaq/public/images/prod-bottling.jpg"
+type = "image"
+title = "factory bottling line machines"
+
+[[outputs]]
+id = "iYEc3zPBbbxujhzbT_ymS"
+uri = "file://artifacts/ar-razzaq/public/images/prod-packaging.jpg"
+type = "image"
+title = "packaging line factory machinery"
+
+[[outputs]]
+id = "hnuI_8KDWESnckboOpGo1"
+uri = "file://artifacts/ar-razzaq/public/images/prod-pet.jpg"
+type = "image"
+title = "PET blowing machine factory"
+
+[[outputs]]
+id = "Awp1MC8yqRCo6SjbzEroF"
+uri = "file://artifacts/ar-razzaq/public/images/prod-automation.jpg"
+type = "image"
+title = "factory automation robotic arm machinery"
+
+[[outputs]]
+id = "9STF2uv-ixA1UlJY9SdOm"
+uri = "file://artifacts/ar-razzaq/public/images/prod-parts.jpg"
+type = "image"
+title = "spare parts industrial mechanical"
+
+[[outputs]]
+id = "YyFOlTUZaqY52gRvMq0hV"
+uri = "file://artifacts/ar-razzaq/public/images/prod-conveyor.jpg"
+type = "image"
+title = "industrial conveyor system warehouse"
+
+[[outputs]]
+id = "ePwBR6kuVOW0rYqqg-ATv"
+uri = "file://artifacts/ar-razzaq/public/images/prod-mining.jpg"
+type = "image"
+title = "heavy mining equipment machinery"
+
+[[outputs]]
+id = "jUTjAejjsw_MXCnOO5q1A"
+uri = "file://artifacts/ar-razzaq/public/images/prod-solutions.jpg"
+type = "image"
+title = "warehouse machinery solutions factory"
+
+[[outputs]]
+id = "xpHTqLRhBm5bO0tb9hrqI"
+uri = "file://artifacts/ar-razzaq/public/images/prod-components.jpg"
+type = "image"
+title = "industrial mechanical components close up machinery"
+
+[[outputs]]
+id = "pxH-WgoP1bCzIstzuPasX"
+uri = "file://artifacts/ar-razzaq/src/assets/images/hero.jpg"
+type = "image"
+title = "industrial bottling line factory dark moody"
+
+[[outputs]]
+id = "80VoxbvHim33YdY1Ud3ji"
+uri = "file://artifacts/ar-razzaq/src/assets/images/pet.jpg"
+type = "image"
+title = "PET plastic bottle blowing machine production"
+
+[[outputs]]
+id = "_DnMoACgJxj4u3nzO4kZD"
+uri = "file://artifacts/ar-razzaq/src/assets/images/packaging.jpg"
+type = "image"
+title = "factory packaging line conveyor belt"
+
+[[outputs]]
+id = "0VxgPMTTIU-YXHP7zkvyQ"
+uri = "file://artifacts/ar-razzaq/src/assets/images/mining.jpg"
+type = "image"
+title = "mining excavator heavy equipment"
+
+[[outputs]]
+id = "6LLy96t6RYhlMput10Ikh"
+uri = "file://artifacts/ar-razzaq/src/assets/images/automation.jpg"
+type = "image"
+title = "industrial automation control room dark"
+
+[[outputs]]
+id = "ArpmWPpZknOoX6kz6giEG"
+uri = "file://artifacts/ar-razzaq/src/assets/images/parts.jpg"
+type = "image"
+title = "warehouse industrial spare parts shelves"
+
+[[outputs]]
+id = "qcpfHYxyfNXb-sdgjMeI4"
+uri = "file://artifacts/ar-razzaq/src/assets/images/logistics.jpg"
+type = "image"
+title = "shipping container port export logistics aerial"
+
+[[outputs]]
+id = "MBtwACXALycLVvRHRU4AH"
+uri = "file://artifacts/ar-razzaq/src/assets/images/plant.jpg"
+type = "image"
+title = "manufacturing plant interior wide cinematic"
+
+[[outputs]]
+id = "R9yZWpiaekMZ7pemdtN_E"
+uri = "file://artifacts/ar-razzaq/src/assets/images/worker.jpg"
+type = "image"
+title = "factory worker hi-vis from behind wide shot"
+
+[[outputs]]
+id = "2yil-C4Yt1cGPUtQj-2BJ"
+uri = "file://artifacts/ar-razzaq/src/assets/images/beverage.jpg"
+type = "image"
+title = "beverage filling line stainless steel"
+
+[[outputs]]
+id = "bNhCIxVFXKv21c95AVBw6"
+uri = "file://artifacts/ar-razzaq/src/assets/images/conveyor.jpg"
+type = "image"
+title = "industrial conveyor system factory"
+
+[[outputs]]
+id = "Kl36-mNNa1Q-BbVdnjm8J"
+uri = "file://artifacts/ar-razzaq/src/assets/images/robotic.jpg"
+type = "image"
+title = "robotic arm packaging factory"
+
+[[outputs]]
+id = "sR340MQyEM_I_--35si4O"
+uri = "file://artifacts/ar-razzaq/src/assets/images/gears.jpg"
+type = "image"
+title = "industrial machine gears close up"
+
+[[outputs]]
+id = "HRU6MVvMJtu0pBPpt249l"
+uri = "file://artifacts/ar-razzaq/src/assets/images/cargo.jpg"
+type = "image"
+title = "cargo ship loading containers port"
+
+[[outputs]]
+id = "MjCHbC_AvZCdmL0R4qL3L"
+uri = "file://artifacts/ar-razzaq/src/assets/images/plant-night.jpg"
+type = "image"
+title = "industrial plant night exterior lit"
